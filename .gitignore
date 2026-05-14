@@ -1,0 +1,7 @@
+build/
+tmp/
+*.tape
+test_input.txt
+test_output.txt
+.cache/
+CMakeUserPresets.json
